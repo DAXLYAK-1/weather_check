@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Прогноз погоды в Тосно</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<h1>Сайт, показывающий погоду в Нурме</h1>
+
+<h3>Сейчас в Нурме:</h3>
+<div class="table">
+    <table border="1">
+        <thead>
+        <th>Температура</th>
+        <th> Влажность </th>
+        <th> Ветер </th>
+        <th> Описание </th>
+        </thead>
+        <tbody>
+        <td>{{ weather.temperature }}°C (ощущается как: {{ weather.feels_like }})</td>
+        <td>Влажность: {{ weather.humidity }}%</td>
+        <td>Ветер: {{ weather.wind_speed }} м/c</td>
+        <td>Описание: {{ weather.description }}</td>
+        </tbody>
+    </table>
+</div>
+</body>
+</html>
